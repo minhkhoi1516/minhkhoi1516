@@ -1,6 +1,6 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=9,17,24&height=280&section=header&text=minhkhoi1516&fontSize=70&fontColor=00FFFF&animation=twinkling&fontAlignY=42&desc=Freedom&descSize=22&descFontColor=FF00FF&descAlignY=63" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=Building things on the internet, Customize it to your liking.;Building+YOUR_PROJECT;Learning+YOUR_LEARNING" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=Building things on the internet, Customize it to your liking.;Building+YOUR_PROJECT;Learning+Ai" alt="Typing SVG"/>
 <br/>
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400"/>
 </div>
